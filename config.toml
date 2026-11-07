@@ -8,7 +8,7 @@ enableEmoji = true
 [params]
   author = "Eugene Teoh"
   lang = "en"
-  description = "ML Engineer at Wayve in London, working on reinforcement learning research."
+  description = "PhD student at Imperial College London, working on robot learning and reinforcement learning."
   [params.style]
     fontFamily = "Inconsolata"
     fontSize = "15pt"
